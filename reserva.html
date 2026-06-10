@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservar | Villa Cipreste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-villa is-scrolled">
+    <div class="container">
+      <a class="brand-mark" href="index.html">Villa Cipreste</a>
+      <div class="ms-auto"><a class="btn btn-sm btn-outline-dark rounded-pill" href="chales.html">Voltar aos chalés</a></div>
+    </div>
+  </nav>
+
+  <main class="section-pad" style="padding-top:150px">
+    <div class="container">
+      <span class="eyebrow">Reserva online</span>
+      <h1 class="display-2 mt-3 mb-4">Escolha seu período na serra.</h1>
+      <p class="lead-soft mb-5">Fluxo demonstrativo para GitHub Pages. Pagamentos, locks e confirmação automática são simulados no navegador.</p>
+
+      <div class="row g-5">
+        <div class="col-lg-8">
+          <div class="stepper">
+            <div class="step" data-step="1">1. Chalé</div>
+            <div class="step" data-step="2">2. Datas</div>
+            <div class="step" data-step="3">3. Hóspede</div>
+            <div class="step" data-step="4">4. Pagamento</div>
+          </div>
+
+          <div class="alert alert-warning d-none" data-alert></div>
+
+          <section class="form-panel reservation-step" data-step="1">
+            <h2>Selecione o chalé</h2>
+            <p class="text-muted">Ao vir da listagem, o chalé já chega pré-selecionado.</p>
+            <div data-reservation-chalets></div>
+            <button class="btn btn-villa" data-next>Continuar</button>
+          </section>
+
+          <section class="form-panel reservation-step d-none" data-step="2">
+            <h2>Selecione as datas</h2>
+            <p class="text-muted">Datas escuras representam reservas ou bloqueios simulados.</p>
+            <div class="calendar-grid mb-4" data-calendar></div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-dark rounded-pill px-4" data-prev>Voltar</button>
+              <button class="btn btn-villa" data-next>Continuar</button>
+            </div>
+          </section>
+
+          <section class="form-panel reservation-step d-none" data-step="3">
+            <h2>Dados do hóspede</h2>
+            <div class="row g-3 mt-1">
+              <div class="col-md-6"><label class="form-label">Nome completo</label><input id="guestName" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label">CPF</label><input id="guestCpf" class="form-control" placeholder="000.000.000-00" required></div>
+              <div class="col-md-6"><label class="form-label">E-mail</label><input id="guestEmail" type="email" class="form-control" required></div>
+              <div class="col-md-6"><label class="form-label">WhatsApp</label><input id="guestPhone" class="form-control" required></div>
+              <div class="col-md-4"><label class="form-label">Hóspedes</label><input id="guestCount" type="number" min="1" class="form-control" required></div>
+              <div class="col-md-8"><label class="form-label">Observações</label><input id="guestNotes" class="form-control" placeholder="Opcional"></div>
+              <div class="col-12"><label class="form-check"><input id="terms" class="form-check-input" type="checkbox"> <span class="form-check-label">Aceito os termos de reserva e a política de cancelamento.</span></label></div>
+            </div>
+            <div class="d-flex gap-2 mt-4">
+              <button class="btn btn-outline-dark rounded-pill px-4" data-prev>Voltar</button>
+              <button class="btn btn-villa" data-next>Continuar</button>
+            </div>
+          </section>
+
+          <section class="form-panel reservation-step d-none" data-step="4">
+            <h2>Pagamento simulado</h2>
+            <p class="text-muted">A reserva real só deve ser confirmada após aprovação do pagamento.</p>
+            <div class="row g-3 mb-4">
+              <div class="col-md-4"><label class="soft-panel p-3 d-block"><input type="radio" name="payment" checked> PIX</label></div>
+              <div class="col-md-4"><label class="soft-panel p-3 d-block"><input type="radio" name="payment"> Crédito</label></div>
+              <div class="col-md-4"><label class="soft-panel p-3 d-block"><input type="radio" name="payment"> Débito</label></div>
+            </div>
+            <div class="soft-panel p-4 mb-4 text-center">
+              <div style="width:150px;height:150px;margin:auto;background:repeating-linear-gradient(45deg,#1E1E1E 0 6px,#FAFAF8 6px 12px);"></div>
+              <p class="text-muted mt-3 mb-0">QR Code PIX demonstrativo · expiração visual de 30 minutos</p>
+            </div>
+            <div data-reservation-result></div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-dark rounded-pill px-4" data-prev>Voltar</button>
+              <button class="btn btn-villa" id="confirmReservation">Finalizar simulação</button>
+            </div>
+          </section>
+        </div>
+
+        <aside class="col-lg-4">
+          <div class="position-sticky" style="top:110px" data-summary></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/reserva.js"></script>
+</body>
+</html>

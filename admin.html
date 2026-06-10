@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Demo | Villa Cipreste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-villa is-scrolled"><div class="container"><a class="brand-mark" href="index.html">Villa Cipreste</a><a class="btn btn-sm btn-outline-dark rounded-pill" href="index.html">Ver site</a></div></nav>
+  <main class="section-pad" style="padding-top:150px">
+    <div class="container">
+      <span class="eyebrow">Painel demonstrativo</span>
+      <h1 class="display-2 mt-3 mb-4">Gestão simulada de reservas.</h1>
+      <div class="alert alert-warning">Esta tela não possui login real, banco de dados ou gravação persistente. É apenas uma demonstração visual para GitHub Pages.</div>
+      <div class="row g-4 mb-5" data-admin-stats></div>
+      <div class="soft-panel p-4 mb-5">
+        <h2>Reservas</h2>
+        <div class="table-responsive"><table class="table table-villa"><thead><tr><th>Código</th><th>Chalé</th><th>Hóspede</th><th>Check-in</th><th>Check-out</th><th>Status</th><th>Total</th></tr></thead><tbody data-admin-reservations></tbody></table></div>
+      </div>
+      <div class="soft-panel p-4">
+        <h2>Bloqueios manuais</h2>
+        <div class="table-responsive"><table class="table table-villa"><thead><tr><th>Chalé</th><th>De</th><th>Até</th><th>Observação</th></tr></thead><tbody data-admin-blocks></tbody></table></div>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/data.js"></script><script src="assets/js/main.js"></script><script src="assets/js/admin-demo.js"></script>
+</body>
+</html>

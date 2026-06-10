@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Villa Cipreste: vila privativa de chalés premium em Serra Negra/SP.">
+  <title>Villa Cipreste | Chalés em Serra Negra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-villa">
+    <div class="container">
+      <a class="brand-mark" href="index.html">Villa Cipreste</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <a class="nav-link" href="chales.html">Os Chalés</a>
+        <a class="nav-link" href="#experiencias">Experiências</a>
+        <a class="nav-link" href="#localizacao">Localização</a>
+        <a class="nav-link" href="reserva.html">Reservar</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <span class="eyebrow reveal from-left">Serra Negra / SP</span>
+      <h1 class="mt-3 mb-4 reveal">Onde a serra encontra o silêncio.</h1>
+      <p class="mb-4 reveal from-right">Nove chalés. Uma vila privativa. Cada detalhe pensado para que você não precise pensar em nada.</p>
+      <div class="d-flex flex-wrap gap-3 reveal">
+        <a href="reserva.html" class="btn btn-villa">Reservar agora</a>
+        <a href="#chales" class="btn btn-ghost-villa">Conhecer os chalés</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-pad" id="chales">
+      <div class="container">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-7">
+            <span class="eyebrow reveal from-left">Os Chalés</span>
+            <h2 class="display-3 mt-3 reveal">Privacidade em nove formas de permanência.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="lead-soft reveal from-right">Cada chalé foi pensado como uma pausa: lareira, vista, textura, silêncio e tempo suficiente para desacelerar.</p>
+          </div>
+        </div>
+        <div class="row g-4" data-home-chalets></div>
+        <div class="text-center mt-5">
+          <a href="chales.html" class="btn btn-villa">Ver todos os chalés</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-light" id="experiencias">
+      <div class="container">
+        <div class="experience-block">
+          <div class="experience-image reveal from-left"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1500&q=85" alt="Varanda com vista para a serra"></div>
+          <div class="experience-text reveal from-right">
+            <span class="eyebrow">A Experiência</span>
+            <h2 class="mt-3">A natureza entra sem pedir licença.</h2>
+            <p class="lead-soft">Varandas abertas, caminhos de pedra e a serra como companhia constante.</p>
+          </div>
+        </div>
+        <div class="experience-block">
+          <div class="experience-image reveal from-right"><img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=1500&q=85" alt="Interior aconchegante de chalé"></div>
+          <div class="experience-text reveal from-left">
+            <span class="eyebrow">Conforto</span>
+            <h2 class="mt-3">Calor na medida certa.</h2>
+            <p class="lead-soft">Lareira, banho demorado, cama generosa e uma rotina que não precisa correr.</p>
+          </div>
+        </div>
+        <div class="experience-block mb-0">
+          <div class="experience-image reveal from-left"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=85" alt="Paisagem natural ao redor dos chalés"></div>
+          <div class="experience-text reveal from-right">
+            <span class="eyebrow">Silêncio</span>
+            <h2 class="mt-3">Exclusividade sem excesso.</h2>
+            <p class="lead-soft">Não é hotel. Não é pousada comum. É uma vila de chalés com curadoria de experiência.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="galeria">
+      <div class="container">
+        <span class="eyebrow reveal from-left">Galeria</span>
+        <h2 class="display-3 my-3 reveal">Imagens para entrar no ritmo da serra.</h2>
+        <div class="gallery-grid mt-5" data-gallery></div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-light" id="localizacao">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5 reveal from-left">
+            <span class="eyebrow">Localização</span>
+            <h2 class="display-4 mt-3">Serra Negra, interior paulista.</h2>
+            <p class="lead-soft">A cerca de 150 km de São Paulo, o Villa Cipreste fica em uma região conhecida pelo clima de montanha, águas minerais e paisagens tranquilas.</p>
+          </div>
+          <div class="col-lg-7 reveal from-right">
+            <iframe class="map-frame" data-map loading="lazy" title="Mapa de Serra Negra"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="contato">
+      <div class="container text-center">
+        <span class="eyebrow reveal">Contato</span>
+        <h2 class="display-4 mt-3 reveal">Para reservas, use nosso sistema online. Para dúvidas, fale conosco.</h2>
+        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 reveal">
+          <a class="btn btn-villa" href="reserva.html">Reservar online</a>
+          <a class="btn btn-outline-dark rounded-pill px-4 py-3" data-whatsapp target="_blank" rel="noopener">WhatsApp Business</a>
+          <a class="btn btn-outline-dark rounded-pill px-4 py-3" href="mailto:reservas@villacipreste.com.br">E-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-4">
+      <div>
+        <div class="brand-mark mb-2">Villa Cipreste</div>
+        <small>© 2026 Villa Cipreste. Todos os direitos reservados.</small>
+      </div>
+      <div class="d-flex flex-wrap gap-4">
+        <a href="chales.html">Os Chalés</a>
+        <a href="termos-reserva.html">Termos</a>
+        <a href="politica-privacidade.html">Privacidade</a>
+        <a href="admin.html">Admin demo</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" data-whatsapp target="_blank" rel="noopener" aria-label="Abrir WhatsApp">☘</a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
